@@ -23,3 +23,7 @@ VALUES
 -- Delete StudentID 1002
 
 -- Display all records
+DELETE FROM Student WHERE
+STUDENTID 1002
+
+SELECT * FROM STUDENT ;
