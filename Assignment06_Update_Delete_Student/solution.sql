@@ -23,7 +23,12 @@ VALUES
 -- Delete StudentID 1002
 
 -- Display all records
-DELETE FROM Student WHERE
-STUDENTID 1002
+UPDATE student
+SET DepartmentID=103
+WHERE Student ='Karthik';
 
-SELECT * FROM STUDENT ;
+DELETE FROM Student 
+WHERE studentID=1002
+
+SELECT * FROM Student;
+
