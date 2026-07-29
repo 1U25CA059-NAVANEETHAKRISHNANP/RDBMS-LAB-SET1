@@ -5,3 +5,12 @@
 -- Use Database
 
 -- Create Department Table
+CREATE DATABASE CollegeDB;
+
+USE CollegeDB;
+
+CREATE TABLE Department (
+    DepartmentID INT PRIMARY KEY,
+    DepartmentName VARCHAR(100),
+    HOD VARCHAR(100)
+); 
